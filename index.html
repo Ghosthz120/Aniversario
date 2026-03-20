@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Aniversário Emilly ❤️</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #6a0dad, #c77dff);
+        color: white;
+        text-align: center;
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2.5em;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    p {
+        font-size: 1.1em;
+        max-width: 700px;
+        margin: 15px auto;
+        line-height: 1.6;
+        animation: fadeIn 3s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Corações */
+    .heart {
+        position: fixed;
+        bottom: -20px;
+        color: #ff4d6d;
+        font-size: 18px;
+        animation: float 5s linear infinite;
+        pointer-events: none;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0) scale(1); opacity: 1; }
+        100% { transform: translateY(-110vh) scale(1.5); opacity: 0; }
+    }
+
+    /* MOBILE */
+    @media (max-width: 600px) {
+        h1 {
+            font-size: 1.8em;
+        }
+
+        p {
+            font-size: 1em;
+            padding: 0 10px;
+        }
+
+        .container {
+            padding: 15px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Feliz aniversário minha irmã ❤️</h1>
+
+    <p>
+        Então esse texto eu só queria agradecer, porque acho que nunca disse isso diretamente,
+        mas eu a considero como uma segunda mãe.<br><br>
+
+        Muito obrigado por sempre estar ao meu lado me apoiando e me aconselhando,
+        você cuida de mim como uma criança e de certa forma muito obrigado por isso,
+        se não fosse pela sua atenção eu nem conheceria metade dos lugares incríveis
+        que você já me proporcionou presenciar.<br><br>
+
+        Além que independente do que eu queira ou pense,
+        você sempre fez o possível pra fazer e me deixar feliz por dias e dias.
+        Mesmo estando cansada, me fazendo de prioridade para depois pensar em si mesma,
+        muito obrigado de verdade.<br><br>
+
+        Enfim eu só queria dizer um pouco de como lhe vejo e como a vejo especial pra mim.
+        Eu tenho orgulho de lhe chamar e dizer que você é minha irmã.
+        Sério, muito obrigado Emilly, a melhor irmã que eu poderia ter. ❤️
+    </p>
+</div>
+
+<script>
+    function createHeart() {
+        const heart = document.createElement('div');
+        heart.classList.add('heart');
+        heart.innerHTML = '❤️';
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 6000);
+    }
+
+    setInterval(createHeart, 400);
+</script>
+
+
+<audio autoplay loop>
+    <source src="golden-hour.mp3" type="audio/mpeg">
+    
+</audio>
+
+</body>
+</html>
